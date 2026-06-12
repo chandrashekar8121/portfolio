@@ -1,0 +1,157 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(0,0,0,0.9);
+    transition: 0.3s;
+}
+
+.navbar-brand {
+    color: cyan !important;
+    font-size: 1.8rem;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: cyan !important;
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#000,#111,#1a1a1a);
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.hero span {
+    color: cyan;
+}
+
+.hero p {
+    color: #aaa;
+}
+
+/* Button */
+.btn-custom {
+    background: cyan;
+    color: black;
+    border-radius: 30px;
+    padding: 12px 30px;
+    font-weight: bold;
+}
+
+.btn-custom:hover {
+    background: white;
+}
+
+/* Sections */
+.section {
+    padding: 100px 0;
+}
+
+.section-title {
+    color: cyan;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* Skill Cards */
+.skill-card {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.skill-card i {
+    font-size: 50px;
+    color: cyan;
+    margin-bottom: 10px;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px cyan;
+}
+
+/* Project Cards */
+.project-card {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px cyan;
+}
+
+/* Contact Form */
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #111;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #aaa;
+}
+
+/* Animation */
+.hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile */
+@media(max-width:768px) {
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero h3 {
+        font-size: 1.2rem;
+    }
+}
